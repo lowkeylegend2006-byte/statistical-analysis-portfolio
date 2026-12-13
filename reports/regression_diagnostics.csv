@@ -1,0 +1,4 @@
+diagnostic,statistic,p_value,interpretation
+Breusch-Pagan heteroskedasticity test,51.14834280319801,3.916171287262652e-06,Evidence of heteroskedasticity
+Jarque-Bera residual normality test,1130.7786821436916,2.8479282630294276e-246,Residuals depart from normality
+Ramsey RESET specification test,0.4127004860238121,0.5209904249269539,No significant evidence of specification problems

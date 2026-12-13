@@ -1,0 +1,13 @@
+,value
+observations,395.0
+variables,33.0
+missing_values,0.0
+duplicate_rows,0.0
+duplicate_columns,0.0
+numerical_variables,16.0
+categorical_variables,17.0
+final_grade_minimum,0.0
+final_grade_maximum,20.0
+final_grade_mean,10.42
+final_grade_median,11.0
+final_grade_standard_deviation,4.58

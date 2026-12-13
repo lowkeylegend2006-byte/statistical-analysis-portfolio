@@ -1,0 +1,3 @@
+test,null_hypothesis,test_statistic,degrees_of_freedom,p_value,holm_adjusted_p_value,significant_at_5_percent,interpretation
+Welch ANOVA: Study time and final grade,Mean final grades are equal across study-time groups,1.5921045015423634,"(3.0, np.float64(95.01921256786352))",0.19641525513136834,0.19641525513136834,False,Fail to reject the null hypothesis
+Welch t-test: Female versus male final grades,Female and male population mean grades are equal,-2.0650572003629564,390.5693560400321,0.03957700303089975,0.0791540060617995,False,Fail to reject the null hypothesis
